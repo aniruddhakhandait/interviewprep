@@ -1,0 +1,10 @@
+*drag and drop component
+basic functionality:
+we can move the task from open section to another 
+calculate how many task i present 
+three column : todo - in progress- done 
+1. add the task 
+2. remove the task
+
+render or display initial Data :
+3 Boards : todo - inprogress - done
