@@ -40,5 +40,5 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 
-#ignore notes file
-.notes.txt
+#ignore file name "Notes.txt"
+notes.txt
